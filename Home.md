@@ -7,4 +7,4 @@
 
 ### Branchstruktur: 
 
-![image](https://github.com/user-attachments/assets/542b3ca1-9474-4502-9ac1-318388ffe47a)
+![image](https://github.com/user-attachments/assets/946c1148-6122-4c59-b1f5-dad910ce488f)
